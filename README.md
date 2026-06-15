@@ -25,6 +25,8 @@ This makes it a challenging environment for predictive modeling.
 
 ![Price Trend](visuals/images/price_trend.png)
 
+Shows early price discovery behavior following the SpaceX IPO, highlighting strong directional movement and regime instability.
+
 ---
 
 ## Objective
@@ -114,6 +116,8 @@ In multiple runs, CNN outputs cluster around ~0.47 probability, indicating weak 
 ## CNN Training Behavior
 
 ![CNN Predictions](visuals/images/training_history.png)
+
+Model outputs cluster near ~0.5 probability, indicating weak class separation and limited learnable structure in current feature space.
 
 ---
 
